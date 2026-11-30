@@ -1,0 +1,42 @@
+{
+  "name": "commit-story",
+  "version": "0.1.0",
+  "description": "Generate Markdown release notes from local git history. No account, no token, no LLM.",
+  "license": "MIT",
+  "author": "Muxima Oliveira",
+  "type": "module",
+  "bin": {
+    "commit-story": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "pretest": "npm run build",
+    "test": "vitest run",
+    "example": "npm run build && node scripts/make-example.mjs"
+  },
+  "keywords": [
+    "git",
+    "release-notes",
+    "changelog",
+    "conventional-commits",
+    "cli"
+  ],
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "@types/node": "24.13.3",
+    "eslint": "9.39.4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.74.0",
+    "vitest": "4.1.7"
+  }
+}
